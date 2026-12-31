@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "541799670771",
+    "project_id": "alhuda-store-a9dcc",
+    "storage_bucket": "alhuda-store-a9dcc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:541799670771:android:dea1fd6eec199f5224e886",
+        "android_client_info": {
+          "package_name": "com.alhudaye.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo7ZrLJ04eMIyGEx1cPxKdfO79uoMK0FI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
